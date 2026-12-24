@@ -1,0 +1,9 @@
+{
+  "format": "openssl-aes-256-cbc-pbkdf2-600000-base64-parts",
+  "parts": 487,
+  "encrypted_bytes": 10398304,
+  "original_bytes": 10398272,
+  "original_sha256": "1cf0caec26d0f22db388e8493cf715c4269569a55d9161544e3e2944c25f3ee4",
+  "encrypted_sha256": "37814aa9abe01dcbc1466a15f40f43a5d5777d6a479d3d62758a41b0e00e9e5e",
+  "decrypt": "cat part*.txt | base64 -d > project.enc && openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in project.enc -out project.zip -pass pass:[PASSWORD] && unzip project.zip"
+}
